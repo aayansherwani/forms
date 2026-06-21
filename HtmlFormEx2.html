@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form</title>
+</head>
+<body>
+
+    <form>
+        <!-- Login Group -->
+        <fieldset>
+            <legend>Login</legend>
+            Username*<br>
+            <input type="text"><br>
+            Password*<br>
+            <input type="password">
+        </fieldset>
+        <br>
+
+        <!-- Gender Group -->
+        <fieldset>
+            <legend>Gender*</legend>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </fieldset>
+        <br>
+
+        <!-- Programming Skill Group -->
+        <fieldset>
+            <legend>Programming Skill</legend>
+            <input type="checkbox"> Java
+            <input type="checkbox" checked> C++
+            <input type="checkbox"> C#
+        </fieldset>
+        <br>
+
+        <!-- Fruit Group -->
+        <fieldset>
+            <legend>Fruit</legend>
+            Choose a fruit:
+            <select>
+                <option>Banana</option>
+                <option>Apple</option>
+                <option>Orange</option>
+            </select>
+        </fieldset>
+        <br>
+
+        <!-- Comment Box -->
+        <textarea rows="6" cols="40">Enter your comment here</textarea>
+        <br><br>
+
+        <!-- Action Buttons -->
+        <input type="submit" value="SEND">
+        <input type="reset" value="RESET">
+    </form>
+
+</body>
+</html>

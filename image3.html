@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Form</title>
+</head>
+<body>
+
+    <h1>Basic HTML Form</h1>
+
+    <form action="#" method="post">
+        <!-- Name Section -->
+        <fieldset>
+            <legend>Name</legend>
+            
+            <p>
+                <label for="first-name">First Name</label><br>
+                <input type="text" id="first-name" name="first_name">
+            </p>
+            
+            <p>
+                <label for="last-name">Last Name</label><br>
+                <input type="text" id="last-name" name="last_name">
+            </p>
+        </fieldset>
+
+        <!-- Other Questions Section -->
+        <fieldset>
+            <legend>Other Questions</legend>
+
+            <!-- Radio Buttons -->
+            <p>Choose a drink:</p>
+            <input type="radio" id="coffee" name="drink" value="coffee">
+            <label for="coffee">coffee</label><br>
+            
+            <input type="radio" id="tea" name="drink" value="tea" checked>
+            <label for="tea">tea</label><br>
+            
+            <input type="radio" id="hot-chocolate" name="drink" value="hot_chocolate">
+            <label for="hot-chocolate">hot chocolate</label>
+
+            <!-- Checkboxes -->
+            <p>What ice cream do you like?</p>
+            <input type="checkbox" id="chocolate" name="ice_cream" value="chocolate">
+            <label for="chocolate">Chocolate</label><br>
+            
+            <input type="checkbox" id="chocolate-pudding" name="ice_cream" value="chocolate_pudding">
+            <label for="chocolate-pudding">Chocolate Pudding</label><br>
+            
+            <input type="checkbox" id="chocolate-peanut-butter" name="ice_cream" value="chocolate_peanut_butter" checked>
+            <label for="chocolate-peanut-butter">Chocolate Peanut Butter</label><br>
+            
+            <input type="checkbox" id="vanilla" name="ice_cream" value="vanilla">
+            <label for="vanilla">Vanilla</label><br>
+            
+            <input type="checkbox" id="strawberry" name="ice_cream" value="strawberry">
+            <label for="strawberry">Strawberry</label>
+
+            <!-- Dropdown Menu -->
+            <p>
+                <label for="school">Select a school:</label><br>
+                <select id="school" name="school">
+                    <option value="harvard">Harvard</option>
+                    <option value="mit">MIT</option>
+                    <option value="stanford">Stanford</option>
+                </select>
+            </p>
+
+            <!-- Text Area -->
+            <p>
+                <label for="comments">Please provide comments:</label><br>
+                <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+            </p>
+        </fieldset>
+
+        <!-- Submit Button -->
+        <p>
+            <input type="submit" value="Submit">
+        </p>
+    </form>
+
+</body>
+</html>
